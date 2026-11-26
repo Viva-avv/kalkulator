@@ -10,8 +10,15 @@ def kurang(kiri, kanan):
     return kiri - kanan
 
 
+def bagi(kiri, kanan):
+    if kanan == 0:
+        return "Error: pembagian dengan nol"
+    return kiri / kanan
+
+
 if __name__ == "__main__":
     # Contoh ini hanya tampil saat program dijalankan langsung.
     print("Kalkulator Sederhana")
     print(format_hasil("+", 2, 3, tambah(2, 3)))
     print(format_hasil("-", 7, 4, kurang(7, 4)))
+    print(format_hasil(":", 8, 2, bagi(8, 2)))
