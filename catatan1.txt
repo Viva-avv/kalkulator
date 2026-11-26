@@ -1,0 +1,1 @@
+git add memilih isi file yang akan masuk ke commit berikutnya.
