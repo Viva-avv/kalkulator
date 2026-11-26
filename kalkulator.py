@@ -20,6 +20,10 @@ def bagi(kiri, kanan):
     return kiri / kanan
 
 
+def maksimum(a, b):
+    return max(a, b)
+
+
 if __name__ == "__main__":
     # Contoh ini hanya tampil saat program dijalankan langsung.
     print("Kalkulator Praktikum")
@@ -27,3 +31,4 @@ if __name__ == "__main__":
     print(format_hasil("-", 7, 4, kurang(7, 4)))
     print(format_hasil("x", 6, 7, kali(6, 7)))
     print(format_hasil(":", 8, 2, bagi(8, 2)))
+    print(f"maksimum(3, 7) = {maksimum(3, 7)}")

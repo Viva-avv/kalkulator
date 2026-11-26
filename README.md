@@ -12,6 +12,7 @@ python kalkulator.py
 
 - Penjumlahan dan pengurangan
 - Perkalian dan pembagian
+- Nilai maksimum dari dua bilangan
 
 ## Penulis
 
