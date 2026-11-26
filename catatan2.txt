@@ -1,0 +1,1 @@
+File baru yang tidak dipilih tetap untracked setelah file lain di-commit.
