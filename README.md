@@ -1,4 +1,4 @@
-# Kalkulator Sederhana
+# Kalkulator Praktikum
 
 Proyek latihan praktikum Git (kelompok Informatika).
 
