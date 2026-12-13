@@ -13,6 +13,8 @@ python kalkulator.py
 - Penjumlahan, pengurangan, perkalian, dan pembagian
 - Nilai maksimum dari dua bilangan
 - Perpangkatan
+- Modulus (sisa bagi), dengan pesan error untuk pembagi nol
+- Akar kuadrat, dengan pesan error untuk bilangan negatif
 
 ## Penulis
 
