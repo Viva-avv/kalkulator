@@ -4,3 +4,4 @@ def format_hasil(operasi, kiri, kanan, hasil):
 
 def pangkat(a, b):
     return a ** b
+# Penulis: Nur Aviva
