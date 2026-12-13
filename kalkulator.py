@@ -20,6 +20,12 @@ def bagi(kiri, kanan):
     return round(kiri / kanan, 2)
 
 
+def akar(a):
+    if a < 0:
+        return "Error: akar bilangan negatif"
+    return round(a ** 0.5, 2)
+
+
 def maksimum(a, b):
     return max(a, b)
 
@@ -33,3 +39,4 @@ if __name__ == "__main__":
     print(format_hasil(":", 8, 2, bagi(8, 2)))
     print(f"maksimum(3, 7) = {maksimum(3, 7)}")
     print(format_hasil("^", 2, 10, pangkat(2, 10)))
+    print("akar 16 =", akar(16))
