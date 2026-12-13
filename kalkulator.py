@@ -17,7 +17,7 @@ def kali(kiri, kanan):
 def bagi(kiri, kanan):
     if kanan == 0:
         return "Error: pembagian dengan nol"
-    return kiri / kanan
+    return round(kiri / kanan, 2)
 
 
 def maksimum(a, b):
