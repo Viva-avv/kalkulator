@@ -10,8 +10,7 @@ python kalkulator.py
 
 ## Fitur
 
-- Penjumlahan dan pengurangan
-- Perkalian dan pembagian
+- Penjumlahan, pengurangan, perkalian, dan pembagian
 - Nilai maksimum dari dua bilangan
 
 ## Penulis
