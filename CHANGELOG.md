@@ -1,5 +1,9 @@
 # Catatan Perubahan
 
+## Praktikum 6
+
+- Proyek dihubungkan ke GitHub dan disinkronkan dengan folder rekan.
+
 ## Praktikum 2
 
 - README kini memuat perintah untuk menjalankan kalkulator.
