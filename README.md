@@ -12,7 +12,9 @@ python kalkulator.py
 
 - Penjumlahan, pengurangan, perkalian, dan pembagian
 - Nilai maksimum dari dua bilangan
+- Perpangkatan
 
 ## Penulis
 
-Nur Aviva- Perpangkatan
+Nur Aviva
+
