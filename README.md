@@ -15,4 +15,4 @@ python kalkulator.py
 
 ## Penulis
 
-Nur Aviva
+Nur Aviva- Perpangkatan
