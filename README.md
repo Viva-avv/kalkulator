@@ -1,4 +1,4 @@
-# Kalkulator Praktikum
+# Kalkulator Praktikum (Python)
 
 Proyek latihan praktikum Git (kelompok Informatika).
 
