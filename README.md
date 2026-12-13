@@ -1,4 +1,4 @@
-# Kalkulator Sederhana
+# Kalkulator Sederhana Python
 
 Proyek latihan praktikum Git (kelompok Informatika).
 
